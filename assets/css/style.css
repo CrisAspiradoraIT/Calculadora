@@ -1,0 +1,278 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f4f4;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  overflow-y: auto;
+  transition: 0.3s;
+}
+
+.calculator {
+  background: #222;
+  padding: 20px;
+  border-radius: 10px;
+  width: 90%;
+  max-width: 320px;
+  transition: 0.3s;
+}
+
+/* Pantalla de operación */
+.display {
+  background: #000;
+  color: #0f0;
+  font-size: 24px;
+  padding: 10px;
+  text-align: right;
+  border-radius: 5px;
+  margin-bottom: 10px;
+  min-height: 40px;
+  height: auto;
+  overflow-x: auto;
+  white-space: nowrap;
+  transition: 0.3s;
+}
+
+/* Pantalla del resultado */
+.result-display {
+  background: #000;
+  color: #34c759;
+  font-size: 18px;
+  padding: 10px;
+  text-align: right;
+  border-radius: 5px;
+  margin-bottom: 10px;
+  min-height: 20px;
+  transition: 0.3s;
+}
+
+/* Botones */
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+button {
+  padding: 15px;
+  font-size: 18px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+button:hover {
+  opacity: 0.8;
+}
+
+
+/* Números */
+.btn-number {
+  background: #333;
+  color: #fff;
+}
+
+
+/* Operadores */
+.btn-operator {
+  background: #ff9500;
+  color: #fff;
+}
+
+
+/* Limpiar */
+.btn-clear {
+  background: #ff3b30;
+  color: #fff;
+}
+
+
+/* Igual */
+.btn-equal {
+  background: #34c759;
+  color: #fff;
+}
+
+
+/* Historial */
+.history {
+  margin-top: 15px;
+  background: #111;
+  color: #fff;
+  border-radius: 5px;
+  padding: 10px;
+  max-height: 120px;
+  overflow-y: auto;
+  transition: 0.3s;
+}
+
+.history h3 {
+  margin: 0 0 10px;
+  text-align: center;
+  font-size: 16px;
+}
+
+.history ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.history li {
+  padding: 6px;
+  cursor: pointer;
+  border-bottom: 1px solid #333;
+  transition: 0.2s;
+}
+
+.history li:hover {
+  background: #333;
+}
+
+
+/* Menú ayuda */
+.help-menu {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.help-menu button {
+  background: #ff9500;
+  color: white;
+  font-size: 14px;
+  padding: 10px;
+}
+
+
+/* Contenido ayuda */
+#helpContent {
+  margin-top: 15px;
+  padding: 10px;
+  background: #eee;
+  border-radius: 5px;
+}
+
+
+/* Modal */
+.modal {
+  display: none;
+  position: fixed;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.6);
+}
+
+
+.modal-content {
+  background: #fff;
+  width: 400px;
+  max-width: 90%;
+  max-height: 80vh;
+  overflow-y: auto;
+  margin: 80px auto;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+
+.close {
+  float: right;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+
+
+
+
+body.light {
+  background: #f4f4f4;
+}
+
+
+body.light .calculator {
+  background: #ddd;
+}
+
+
+body.light .display,
+body.light .result-display {
+  background: #fff;
+  color: #000;
+}
+
+
+body.light .history {
+  background: #fff;
+  color: #000;
+}
+
+
+body.light .history li {
+  border-bottom: 1px solid #ccc;
+}
+
+
+body.light .history li:hover {
+  background: #e5e5e5;
+}
+
+
+body.light #helpContent {
+  background: #ddd;
+}
+
+
+
+body.light .btn-number {
+  background: #fff;
+  color: #000;
+}
+
+
+body.light .btn-theme,
+body.light .btn-help {
+  background: #007aff;
+}
+
+
+.btn-theme,
+.btn-help {
+  background: #ff3b30;
+  color: #fff;
+}
+
+
+body,
+.calculator,
+button,
+.display,
+.result-display,
+.history {
+  transition: 0.3s;
+}
+
+
+
+@media(max-width:400px){
+
+  button {
+    padding: 12px;
+    font-size: 16px;
+  }
+
+  .display {
+    font-size: 20px;
+  }
+
+  .result-display {
+    font-size: 16px;
+  }
+
+}

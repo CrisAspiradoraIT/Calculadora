@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Examen - Calculadora</title>
+    <link rel="stylesheet" href="./assets/css/style.css">
+  </head>
+
+  <body>
+
+    <div class="calculator">
+
+      <div id="display" class="display">0</div>
+
+      <div id="result" class="result-display">Resultado: 0</div>
+
+      <div class="buttons">
+
+        <button class="btn-clear" onclick="clearDisplay()">C</button>
+        <button class="btn-operator" onclick="appendValue('/')">/</button>
+        <button class="btn-operator" onclick="appendValue('*')">*</button>
+        <button class="btn-operator" onclick="appendValue('-')">-</button>
+
+        <button class="btn-number" onclick="appendValue('7')">7</button>
+        <button class="btn-number" onclick="appendValue('8')">8</button>
+        <button class="btn-number" onclick="appendValue('9')">9</button>
+        <button class="btn-operator" onclick="appendValue('+')">+</button>
+
+        <button class="btn-number" onclick="appendValue('4')">4</button>
+        <button class="btn-number" onclick="appendValue('5')">5</button>
+        <button class="btn-number" onclick="appendValue('6')">6</button>
+        <button class="btn-equal" onclick="calculateResult()">=</button>
+
+        <button class="btn-number" onclick="appendValue('1')">1</button>
+        <button class="btn-number" onclick="appendValue('2')">2</button>
+        <button class="btn-number" onclick="appendValue('3')">3</button>
+        <button class="btn-number" onclick="appendValue('0')">0</button>
+
+        <button class="btn-operator" onclick="appendValue('(')">(</button>
+        <button class="btn-operator" onclick="appendValue(')')">)</button>
+        <button class="btn-operator" onclick="appendValue('.')">.</button>
+        <button class="btn-operator" onclick="appendValue(',')">,</button>
+        <button class="btn-operator" onclick="appendValue('%')">%</button>
+
+        <button class="btn-operator" onclick="appendValue('root(')">ⁿ√</button>
+        <button class="btn-operator" onclick="appendValue('log(')">log</button>
+        <button class="btn-operator" onclick="appendValue('ln(')">ln</button>
+        <button class="btn-operator" onclick="appendValue('abs(')">abs</button>
+
+        <button class="btn-operator" onclick="appendValue('sin(')">sin</button>
+        <button class="btn-operator" onclick="appendValue('cos(')">cos</button>
+        <button class="btn-operator" onclick="appendValue('tan(')">tan</button>
+        <button class="btn-operator" onclick="appendValue('exp(')">eˣ</button>
+
+        <button class="btn-theme" onclick="toggleTheme()">Tema</button>
+        <button class="btn-help" onclick="openHelp()">Ayuda</button>
+
+      </div>
+
+      <div class="history">
+        <h3>Historial</h3>
+        <ul id="historyList"></ul>
+      </div>
+
+    </div>
+
+
+    <div id="helpModal" class="modal">
+
+      <div class="modal-content">
+
+        <span class="close" onclick="closeHelp()">&times;</span>
+
+        <h2>Ayuda</h2>
+
+       
+
+
+        <div class="help-menu">
+
+          <h3>Ayuda detallada</h3>
+
+          <button onclick="showHelp('raiz')">Raíz n-ésima</button>
+          <button onclick="showHelp('log')">Logaritmo base 10</button>
+          <button onclick="showHelp('ln')">Logaritmo natural</button>
+          <button onclick="showHelp('sin')">Seno</button>
+          <button onclick="showHelp('cos')">Coseno</button>
+          <button onclick="showHelp('tan')">Tangente</button>
+          <button onclick="showHelp('abs')">Valor absoluto</button>
+          <button onclick="showHelp('exp')">Exponencial</button>
+          <button onclick="showHelp('porcentaje')">Porcentaje</button>
+
+        </div>
+
+
+        <div id="helpContent">
+
+          <h3>Información de la operación</h3>
+
+          <p>
+            Seleccione una operación para ver:
+          </p>
+
+          <ul>
+            <li>Explicación.</li>
+            <li>Formato correcto de ingreso.</li>
+            <li>Ejemplo de uso.</li>
+          </ul>
+
+        </div>
+
+
+      </div>
+
+    </div>
+
+
+    <script src="./assets/js/script.js"></script>
+
+  </body>
+
+</html>
